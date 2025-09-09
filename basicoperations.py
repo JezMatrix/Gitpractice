@@ -1,5 +1,5 @@
 #Basic opeations
-a=10
+a=30
 b=20
 c=a+b
 d=a-b
@@ -8,4 +8,4 @@ f=a/b
 print(c)
 print(d)
 print(e)
-print(f)'''
+print(f)
